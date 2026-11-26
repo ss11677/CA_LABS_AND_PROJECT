@@ -1,0 +1,13 @@
+# Code only: Vivado build output, documents and archives stay local
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.docx
+*.pdf
+*.zip
+*.png
+*.jpeg
+.vscode/
